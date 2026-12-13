@@ -1,0 +1,6 @@
+{
+  "type": "mcp",
+  "name": "opsphere",
+  "description": "Remote Opsphere MCP with browser OAuth",
+  "content": "{\n  \"url\": \"https://mcp-cursor.opsphere.io/mcp\",\n  \"auth\": {\n    \"CLIENT_ID\": \"cursor-mcp\",\n    \"scopes\": [\n      \"mcp:tools\"\n    ]\n  }\n}"
+}

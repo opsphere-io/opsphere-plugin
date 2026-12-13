@@ -48,6 +48,12 @@ test('publication material remains a draft with an explicit missing public SHA g
   assert.equal(draft.official.localAndAppTestConfirmation, false);
   assert.equal(draft.xaiCatalogEntry.source.sha, null);
   assert.equal(draft.directory.sourceLocked, true);
+  for (const component of draft.directory.components) {
+    const content = json(`docs/grok/${component.contentFile}`);
+    assert.equal(content.name, component.name);
+    assert.equal(content.type, component.type);
+    assert.ok(content.content);
+  }
   const count = type => draft.directory.components.filter(component => component.type === type).length;
   assert.deepEqual(['rule', 'mcp', 'skill', 'command', 'agent'].map(count), [2, 1, 18, 9, 6]);
 });
