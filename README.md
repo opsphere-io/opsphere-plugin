@@ -1,4 +1,4 @@
-# Opsphere — DevOps & SRE Intelligence for Cursor
+# Opsphere — DevOps & SRE Intelligence for Grok Build (formerly Cursor)
 
 > Query logs, diagnose incidents, check deploys, and manage your infrastructure — without leaving the IDE.
 
@@ -15,6 +15,10 @@
 ![Opsphere banner](assets/banners/banner1-dark.png)
 
 ---
+
+## Grok distribution review
+
+The editor package is `plugins/opsphere/` (1.0.32). The isolated [Grok terminal/Bot candidate](opsphere-grok/README.md) adds host-specific skills. Official listings and end-to-end acceptance are pending; see [release review](docs/GROK-PUBLICATION-REVIEW.md). The community directory is separate from official marketplaces.
 
 ## What is Opsphere?
 

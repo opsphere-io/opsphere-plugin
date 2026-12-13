@@ -1,0 +1,15 @@
+{
+  "name": "opsphere",
+  "owner": {
+    "name": "Opsphere",
+    "email": "contact@opsphere.io"
+  },
+  "plugins": [
+    {
+      "name": "opsphere",
+      "source": "./opsphere-grok",
+      "description": "Investigate incidents, endpoints, failed CI and release readiness with Opsphere remote MCP tools and guided skills for Grok Build and Grok Bot.",
+      "version": "1.0.0"
+    }
+  ]
+}

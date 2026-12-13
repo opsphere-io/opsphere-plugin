@@ -1,0 +1,13 @@
+{
+  "name": "opsphere",
+  "version": "1.0.0",
+  "description": "Investigate incidents, endpoints, failed CI and release readiness with Opsphere remote MCP tools and guided skills for Grok Build and Grok Bot.",
+  "author": {
+    "name": "Opsphere",
+    "email": "contact@opsphere.io"
+  },
+  "homepage": "https://opsphere.io",
+  "repository": "https://github.com/opsphere-io/opsphere-plugin",
+  "license": "MIT",
+  "logo": "assets/logo-icon.svg"
+}

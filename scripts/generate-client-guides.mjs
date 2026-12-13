@@ -63,6 +63,12 @@ function renderShared(catalog, configs) {
     '',
     clientHeading(catalog, 'copilot'),
     '',
+    clientHeading(catalog, 'grok-build'),
+    '',
+    clientHeading(catalog, 'grok-terminal'),
+    '',
+    clientHeading(catalog, 'grok-bot'),
+    '',
     clientHeading(catalog, 'generic'),
     '',
     '## Remote MCP configuration',
@@ -364,10 +370,16 @@ export function generateGuides() {
       'revocation',
     ],
   });
-  return { shared, warp, opencode, antigravity, copilot };
+  const grok = ['# Connect Opsphere to Grok', '', banner, '', catalog.account, '',
+    clientHeading(catalog, 'grok-build'), '', clientHeading(catalog, 'grok-terminal'), '', clientHeading(catalog, 'grok-bot'), '',
+    '## Verify', '', ...catalog.verification.map(step => `- ${step}`), '',
+    '## Acceptance boundary', '', 'Candidate packages and static validation do not establish a marketplace listing or end-to-end client support. Record the real-client matrix before submission. Uninstalling does not revoke the gateway OAuth session.', '',
+  ].join('\n');
+  return { shared, warp, opencode, antigravity, copilot, grok };
 }
 
 const outputs = [
+  ['docs/GROK-CONNECTION-GUIDE.md', 'grok'],
   ['skills/connect-another-client/references/connect.md', 'shared'],
   ['opsphere-warp/guides/connect.md', 'shared'],
   ['opsphere-warp/skills/connect-another-client/references/connect.md', 'shared'],

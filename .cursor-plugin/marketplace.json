@@ -5,8 +5,8 @@
     "email": "contact@opsphere.io"
   },
   "metadata": {
-    "description": "Opsphere DevOps, SRE, and QA intelligence plugins for Cursor.",
-    "version": "1.0.31",
+    "description": "Opsphere operational intelligence plugins for Grok Build (formerly Cursor).",
+    "version": "1.0.32",
     "pluginRoot": "plugins"
   },
   "plugins": [

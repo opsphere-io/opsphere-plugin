@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.32] - 2026-12-13 (Grok review candidate)
+
+- Grok Build editor metadata, generated connection guides and publication review materials.
+- Isolated `opsphere-grok/` terminal/Bot candidate: 13 generated skills, remote HTTP MCP, no hooks or local runtime. Bot instructions require neither generic MCP resources nor MCP prompts and direct credential entry to Opsphere Admin.
+- `.grok-plugin/marketplace.json` selects the Grok candidate without changing Claude/Codex marketplace descriptors.
+- Live OAuth, workspace isolation and marketplace installation remain explicit acceptance gates; no publication or deployment is implied.
+- Distribution versions: Cursor/Grok Build **1.0.32**, Grok candidate **1.0.0**; other channels unchanged.
+
 ## [Unreleased] (Claude plugin package for the Anthropic directory)
 
 - **Claude:** the plugin moves from the repo root to [`opsphere-claude/`](opsphere-claude/README.md), the folder submitted to Anthropic's plugin directory. `.claude-plugin/marketplace.json` now points at `./opsphere-claude`; install commands (`claude plugin install opsphere@opsphere`) and the plugin name are unchanged. Root `.claude-plugin/plugin.json` and `.claude.mcp.json` are removed (the MCP config is now `opsphere-claude/.mcp.json`, same server and OAuth settings).

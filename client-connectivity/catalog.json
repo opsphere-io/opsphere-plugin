@@ -11,7 +11,7 @@
   "catalogPolicy": "When ops_my_usage reports catalog.mode=stable, tools/list is the public connector catalog, independent of workspace and plan. Listed does not mean permitted, configured or connected. Workspace switches require no reconnect. Every call validates the selected workspace, plan, enabled tools, permissions, credentials and limits. Never force Personal or switch automatically. One reload may be needed after activation or future tool/schema releases in clients that ignore change notifications.",
   "clients": {
     "cursor": {
-      "title": "Cursor",
+      "title": "Grok Build editor (formerly Cursor)",
       "steps": [
         "Install the Opsphere plugin, enable its remote MCP server and complete browser OAuth."
       ]
@@ -107,6 +107,30 @@
       "title": "Other MCP client",
       "steps": [
         "Configure the remote URL with Streamable HTTP, OAuth discovery, PKCE S256 and DCR. Compatibility is not guaranteed; do not use static bearer credentials."
+      ]
+    },
+    "grok-build": {
+      "title": "Grok Build editor",
+      "steps": [
+        "Review candidate: import https://github.com/opsphere-io/opsphere-plugin as a marketplace in Customize, then select opsphere from plugins/opsphere/. Verify the approved revision is public first; this is not proof of an official listing.",
+        "Enable the remote MCP server and complete browser OAuth with the same account. Select the intended workspace explicitly. The existing cursor-mcp client ID and documented callbacks are retained."
+      ]
+    },
+    "grok-terminal": {
+      "title": "Grok Build Terminal",
+      "steps": [
+        "Review candidate: validate and install the obtained opsphere-grok/ directory with grok plugin validate and grok plugin install. Review the trust prompt. Do not install a manual Opsphere MCP entry at the same time.",
+        "Open /mcps, choose Opsphere and complete browser OAuth. The candidate uses discovery/DCR; do not set client_id, callback, bearer tokens or secrets yourself.",
+        "Use the package onboarding and investigation skills. End-to-end OAuth, refresh and workspace acceptance remain pending until recorded for this client version."
+      ]
+    },
+    "grok-bot": {
+      "title": "Grok Bot",
+      "steps": [
+        "Review candidate: open Connect apps and Add a custom connector; choose Remote HTTPS and enter https://mcp-cursor.opsphere.io/mcp. Do not claim an official marketplace listing before it is accepted.",
+        "Complete the connector OAuth flow with the same Opsphere account and explicitly select the workspace. If the callback/client metadata is rejected, report the redacted shape; never weaken allowlists or copy credentials.",
+        "Use the available host tool catalog and the candidate opsphere-grok/ skills if this host loads them. General MCP resource browsing and MCP prompts are not required. Bot packaging and end-to-end OAuth acceptance are pending.",
+        "Configure provider credentials in Opsphere Admin; AWS uses Cloud Catalog. Never paste provider keys, passwords or tokens in chat."
       ]
     }
   },

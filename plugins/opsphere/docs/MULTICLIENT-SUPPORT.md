@@ -42,3 +42,7 @@ Plugin rollback means reinstalling a known published version using that client's
 Published manifests, downloadable sources and passing CI prove distribution, not an end-to-end pass for every client and plan. Warp cloud/Oz/Slack-triggered cloud agents remain outside this package's support scope. Copilot cloud agent remains outside the Copilot package's support scope. OpenCode and GitHub Copilot CLI continue to use DCR. Antigravity uses stable CIMD (`https://antigravity.google/oauth/client-metadata.json`, callback `https://antigravity.google/oauth-callback`); do not treat Antigravity as `dcr_*`. The operational release owner tracks the real-client matrix separately and must not mark unexecuted tests as passed.
 
 Manual matrices: [OpenCode](OPENCODE-TEST-CASES.md), [Antigravity](ANTIGRAVITY-TEST-CASES.md), [Copilot](COPILOT-TEST-CASES.md), [Codex](CODEX-TEST-CASES.md).
+
+## Grok review candidates
+
+Grok Build editor reuses the Cursor descriptor and existing cursor-mcp identity. The isolated terminal/Bot candidate is opsphere-grok/ selected by .grok-plugin/marketplace.json; no separate Grok gateway identity is claimed. See [connection guide](GROK-CONNECTION-GUIDE.md) and [publication review](GROK-PUBLICATION-REVIEW.md). Neither official listing nor real-client OAuth acceptance is established by package CI.
