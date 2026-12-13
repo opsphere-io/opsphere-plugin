@@ -14,7 +14,7 @@ Prepared on 2026-12-13. Nothing submitted or published by this change.
 
 The authenticated editor of the existing Opsphere listing was inspected on 2026-12-13 without changing fields or saving. The Repository URL is locked to `impactotecnologico/mcp-ops-plugin` because the listing was imported from GitHub. Components are editable individually; the visible editor and menu expose no reimport/refresh action. The menu shows Verification requested. A maintainer-assisted source migration is needed to switch this listing to `opsphere-io/opsphere-plugin`; do not delete, unpublish or create a duplicate to bypass the lock.
 
-The editor accepts a logo upload, not a Logo URL field. Use the owner-supplied https://opsphere.io/logo.png as the intended logo; the live URL returned HTTP 200 and image/png, with dimensions 232×256, so it does not meet the official square-logo requirement. The draft includes the existing square logo-icon.svg as a review alternative; no image was modified or uploaded. The official submission form accepts that URL directly.
+The editor accepts a logo upload, not a Logo URL field. The owner-supplied https://opsphere.io/logo.png returned HTTP 200 and image/png, with dimensions 232×256. The selected submission logo is the existing `assets/logo-icon.svg`: 180×180 with a background plate, unchanged. The official form accepts a square SVG or PNG URL. The pinned release snapshot must use the selected asset's exact commit URL; the supplied PNG is preserved and no image is uploaded by these changes.
 
 ## Publication sequence after approval
 

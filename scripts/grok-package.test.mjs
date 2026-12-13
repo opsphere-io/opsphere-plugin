@@ -48,6 +48,12 @@ test('publication material remains a draft with an explicit missing public SHA g
   assert.equal(draft.official.localAndAppTestConfirmation, false);
   assert.equal(draft.xaiCatalogEntry.source.sha, null);
   assert.equal(draft.directory.sourceLocked, true);
+  assert.equal(draft.logoReview.selectedAsset, 'assets/logo-icon.svg');
+  const logo = read(draft.logoReview.selectedAsset);
+  assert.match(logo, /width="180" height="180"/);
+  assert.match(logo, /<rect[^>]+fill="#[0-9A-Fa-f]+"/);
+  assert.equal(draft.plugin.logoUrl.endsWith('/assets/logo-icon.svg'), true);
+  assert.deepEqual(draft.xaiCatalogEntry.keywords, ['opsphere', 'opsphere mcp', 'opsphere gateway']);
   for (const component of draft.directory.components) {
     const content = json(`docs/grok/${component.contentFile}`);
     assert.equal(content.name, component.name);

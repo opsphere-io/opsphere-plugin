@@ -12,7 +12,7 @@
     "version": "1.0.32",
     "repository": "https://github.com/opsphere-io/opsphere-plugin",
     "website": "https://opsphere.io",
-    "logoUrl": "https://opsphere.io/logo.png",
+    "logoUrl": "https://raw.githubusercontent.com/opsphere-io/opsphere-plugin/main/plugins/opsphere/assets/logo-icon.svg",
     "description": "Investigate incidents, failed CI pipelines, deployments and endpoint health in Grok Build and Grok Bot through the Opsphere remote MCP gateway. Browser OAuth, workspace-scoped access and guided operational workflows."
   },
   "directory": {
@@ -267,9 +267,8 @@
     "homepage": "https://opsphere.io",
     "keywords": [
       "opsphere",
-      "devops",
-      "sre",
-      "incident-response"
+      "opsphere mcp",
+      "opsphere gateway"
     ],
     "domains": [
       "opsphere.io"
@@ -281,8 +280,11 @@
     "width": 232,
     "height": 256,
     "meetsSquareRequirement": false,
-    "squareAlternativeUrl": "https://raw.githubusercontent.com/opsphere-io/opsphere-plugin/main/plugins/opsphere/assets/logo-icon.svg",
-    "action": "The supplied PNG is not square. Review the existing square brand asset or approve a square rendition before submission."
+    "selectedAsset": "assets/logo-icon.svg",
+    "selectedWidth": 180,
+    "selectedHeight": 180,
+    "backgroundPlate": true,
+    "action": "Use the existing square Opsphere brand SVG. Preserve the supplied PNG unchanged. The pinned release snapshot uses the exact commit URL for the selected asset."
   },
   "xaiPinStatus": "Pending final reviewed, publicly reachable commit. null is an explicit blocker, not a valid catalog pin."
 }
